@@ -1,0 +1,6 @@
+{
+  "name": "Vibra-Guide (Spot-Sense)",
+  "description": "RFID-based smart tourist guidance system concept and interactive prototype simulator for VIT Pune EDI project (Group 11, CS-AIML-C, AY 2026-27).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

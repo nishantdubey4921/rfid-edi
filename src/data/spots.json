@@ -1,0 +1,147 @@
+[
+  {
+    "tagId": "VG-PN-001",
+    "order": 1,
+    "area": "Kasba Peth, Pune",
+    "image": "/src/assets/images/spot_shaniwar_wada_1797930389592.jpg",
+    "imageAlt": "Main arched stone gateway and spiked teak doors of Shaniwar Wada fortification in Pune",
+    "nextSpotId": "VG-PN-002",
+    "sampleNotice": "Sample content — historical description to be verified.",
+    "locales": {
+      "en": {
+        "name": "Shaniwar Wada",
+        "shortDescription": "Historic 18th-century fortification in central Pune, once the ceremonial seat of the Peshwas of the Maratha Empire. Known for its massive Dilli Darwaza gate, carved stone ramparts, and lotus fountain courtyard.",
+        "directionsToNext": "Exit through Dilli Darwaza, travel northeast toward Kalyani Nagar and Yerawada along Nagar Road for roughly 9 km to reach Aga Khan Palace.",
+        "narrationText": "Welcome to Shaniwar Wada. This sample guide introduces the 18th-century fortification known for its towering Dilli Darwaza gate and stone ramparts. Next on the route, head northeast toward Yerawada to visit Aga Khan Palace."
+      },
+      "hi": {
+        "name": "शनिवार वाड़ा",
+        "shortDescription": "पुणे के केंद्र में स्थित 18वीं शताब्दी का ऐतिहासिक किला, जो कभी मराठा साम्राज्य के पेशवाओं का प्रमुख निवास स्थान था। यह अपने विशाल दिल्ली दरवाजे, पत्थर की प्राचीर और कमल फव्वारा परिसर के लिए जाना जाता है।",
+        "directionsToNext": "दिल्ली दरवाजे से बाहर निकलें और कल्याणी नगर व येरवडा की ओर नगर रोड पर लगभग 9 किमी उत्तर-पूर्व दिशा में बढ़ें। अगला स्थल आगा खान पैलेस है।",
+        "narrationText": "शनिवार वाड़ा में आपका स्वागत है। यह नमूना जानकारी 18वीं शताब्दी के ऐतिहासिक किले और उसके विशाल दिल्ली दरवाजे का परिचय देती है। अगले पड़ाव के लिए येरवडा की ओर आगा खान पैलेस जाएं।"
+      },
+      "mr": {
+        "name": "शनिवार वाडा",
+        "shortDescription": "पुण्याच्या मध्यभागी असलेला 18 व्या शतकातील ऐतिहासिक वाडा, जो पूर्वी मराठा साम्राज्याच्या पेशव्यांचे मुख्य केंद्र होता. भव्य दिल्ली दरवाजा, दगडी तटबंदी आणि कमळ कारंजे यासाठी हे ठिकाण ओळखले जाते.",
+        "directionsToNext": "दिल्ली दरवाज्यातून बाहेर पडून कल्याणी नगर आणि येरवडा मार्गे नगर रोडने सुमारे 9 किमी ईशान्येकडे जा. पुढील ठिकाण आगा खान पॅलेस आहे.",
+        "narrationText": "शनिवार वाड्यात आपले स्वागत आहे. ही नमुना माहिती 18 व्या शतकातील या ऐतिहासिक वाड्याची आणि भव्य दिल्ली दरवाज्याची ओळख करून देते. पुढे येरवडा येथील आगा खान पॅलेसकडे जा."
+      }
+    }
+  },
+  {
+    "tagId": "VG-PN-002",
+    "order": 2,
+    "area": "Yerawada, Pune",
+    "image": "/src/assets/images/spot_aga_khan_palace_1797930390712.jpg",
+    "imageAlt": "Wide cream sandstone arches and manicured green lawns of Aga Khan Palace in Pune",
+    "nextSpotId": "VG-PN-003",
+    "sampleNotice": "Sample content — historical description to be verified.",
+    "locales": {
+      "en": {
+        "name": "Aga Khan Palace",
+        "shortDescription": "Built in 1892 with sweeping Italianate arches and shaded verandahs set within wide gardens. The site holds lasting importance in India's freedom movement and features a serene memorial courtyard.",
+        "directionsToNext": "Return southwest toward Budhwar Peth in old Pune along Bund Garden Road and Shivaji Road (about 8 km) to reach Dagdusheth Halwai Ganpati Temple.",
+        "narrationText": "You have arrived at Aga Khan Palace. Built in 1892, this sample entry notes its arched corridors, gardens, and link to India's freedom movement. Next, travel southwest toward Budhwar Peth to visit Dagdusheth Halwai Ganpati Temple."
+      },
+      "hi": {
+        "name": "आगा खान पैलेस",
+        "shortDescription": "1892 में निर्मित यह भव्य भवन अपने चौड़े मेहराबों, छायादार बरामदों और शांत बगीचों के लिए प्रसिद्ध है। भारत के स्वतंत्रता आंदोलन से जुड़े इस स्थल का ऐतिहासिक महत्व अत्यंत विशेष है।",
+        "directionsToNext": "बंड गार्डन रोड और शिवाजी रोड से लगभग 8 किमी दक्षिण-पश्चिम में पुराने पुणे के बुधवार पेठ क्षेत्र की ओर जाएं। अगला स्थल दगडूशेठ हलवाई गणपति मंदिर है।",
+        "narrationText": "आगा खान पैलेस में आपका स्वागत है। 1892 में बने इस परिसर की नमूना जानकारी इसके मेहराबदार गलियारों और स्वतंत्रता आंदोलन से जुड़े इतिहास का उल्लेख करती है। अगला पड़ाव दगडूशेठ हलवाई गणपति मंदिर है।"
+      },
+      "mr": {
+        "name": "आगा खान पॅलेस",
+        "shortDescription": "1892 मध्ये बांधलेला हा वास्तू परिसर प्रशस्त कमानी, सावलीदार व्हरांडे आणि हिरव्यागार बागांसाठी प्रसिद्ध आहे. भारताच्या स्वातंत्र्यलढ्याशी निगडित असलेले हे एक महत्त्वाचे स्मृतीस्थळ मानले जाते.",
+        "directionsToNext": "बंड गार्डन रोड आणि शिवाजी रोडने सुमारे 8 किमी नैऋत्येकडे बुधवार पेठ परिसरात जा. पुढील ठिकाण दगडूशेठ हलवाई गणपती मंदिर आहे.",
+        "narrationText": "आगा खान पॅलेसमध्ये आपले स्वागत आहे. 1892 मध्ये उभारलेल्या या वास्तूची ही नमुना माहिती तिच्या कमानी आणि स्वातंत्र्यलढ्यातील इतिहासाची ओळख देते. पुढील ठिकाण दगडूशेठ हलवाई गणपती मंदिर आहे."
+      }
+    }
+  },
+  {
+    "tagId": "VG-PN-003",
+    "order": 3,
+    "area": "Budhwar Peth, Pune",
+    "image": "/src/assets/images/spot_dagdusheth_temple_1797930389535.jpg",
+    "imageAlt": "Ornate carved Maratha temple facade softly illuminated at dusk in Pune",
+    "nextSpotId": "VG-PN-004",
+    "sampleNotice": "Sample content — historical description to be verified.",
+    "locales": {
+      "en": {
+        "name": "Dagdusheth Halwai Ganpati Temple",
+        "shortDescription": "Widely visited heritage temple in the heart of Budhwar Peth, celebrated for its intricately decorated facade, devotional traditions, and prominent role during Pune's annual Ganeshotsav gatherings.",
+        "directionsToNext": "Cross the Mutha River northwest via Maharshi Shinde or Balgandharva bridge toward Jangli Maharaj Road (about 2.5 km) to reach Pataleshwar Cave Temple.",
+        "narrationText": "Welcome to Dagdusheth Halwai Ganpati Temple. This sample entry introduces a prominent landmark in Budhwar Peth, especially active during Ganeshotsav. Next, cross toward Jangli Maharaj Road to explore Pataleshwar Cave Temple."
+      },
+      "hi": {
+        "name": "दगडूशेठ हलवाई गणपति मंदिर",
+        "shortDescription": "बुधवार पेठ के केंद्र में स्थित यह प्रसिद्ध मंदिर अपनी नक्काशीदार वास्तुकला, आस्था और पुणे के वार्षिक गणेशोत्सव की परंपराओं के लिए जाना जाता है।",
+        "directionsToNext": "मुठा नदी पार कर महर्षि शिंदे या बालगंधर्व पुल से लगभग 2.5 किमी उत्तर-पश्चिम दिशा में जंगली महाराज रोड की ओर जाएं। अगला स्थल पातालेश्वर गुफा मंदिर है।",
+        "narrationText": "दगडूशेठ हलवाई गणपति मंदिर में आपका स्वागत है। यह नमूना विवरण बुधवार पेठ के इस प्रमुख धार्मिक और सांस्कृतिक स्थल का परिचय देता है। अगला पड़ाव जंगली महाराज रोड पर पातालेश्वर गुफा मंदिर है।"
+      },
+      "mr": {
+        "name": "दगडूशेठ हलवाई गणपती मंदिर",
+        "shortDescription": "बुधवार पेठेतील हे प्रसिद्ध मंदिर सुंदर कलाकुसर, भक्तिभाव आणि पुण्यातील वार्षिक गणेशोत्सव परंपरेसाठी देशभर ओळखले जाते.",
+        "directionsToNext": "मुठा नदी ओलांडून महर्षि शिंदे किंवा बालगंधर्व पुलामार्गे सुमारे 2.5 किमी वायव्येकडे जंगली महाराज रोडच्या दिशेने जा. पुढील ठिकाण पातालेश्वर लेणी मंदिर आहे.",
+        "narrationText": "दगडूशेठ हलवाई गणपती मंदिरात आपले स्वागत आहे. ही नमुना माहिती बुधवार पेठेतील या प्रसिद्ध सांस्कृतिक आणि धार्मिक स्थळाची ओळख करून देते. पुढे जंगली महाराज रोडवरील पातालेश्वर लेणी मंदिराकडे जा."
+      }
+    }
+  },
+  {
+    "tagId": "VG-PN-004",
+    "order": 4,
+    "area": "Jangli Maharaj Road, Pune",
+    "image": "/src/assets/images/spot_pataleshwar_cave_1797930389152.jpg",
+    "imageAlt": "Ancient rock-cut basalt stone pillars and courtyard pavilion of Pataleshwar Cave Temple in Pune",
+    "nextSpotId": "VG-PN-005",
+    "sampleNotice": "Sample content — historical description to be verified.",
+    "locales": {
+      "en": {
+        "name": "Pataleshwar Cave Temple",
+        "shortDescription": "Rock-cut basalt temple dating back to around the 8th century during the Rashtrakuta period. Carved from a single block of stone, its pillared hall and circular Nandi pavilion sit quietly beneath street level.",
+        "directionsToNext": "Head south across Lakdi Pul toward Bajirao Road and Shukrawar Peth (about 2.8 km) to reach Raja Dinkar Kelkar Museum.",
+        "narrationText": "You are at Pataleshwar Cave Temple. Carved from monolithic basalt rock, this sample overview highlights its ancient pillared courtyard. Next, move south across Lakdi Pul to Raja Dinkar Kelkar Museum."
+      },
+      "hi": {
+        "name": "पातालेश्वर गुफा मंदिर",
+        "shortDescription": "लगभग 8वीं शताब्दी के राष्ट्रकूट काल में एक ही बेसाल्ट चट्टान को तराशकर बनाया गया यह मंदिर अपने स्तंभयुक्त मंडप और शांत प्रांगण के लिए जाना जाता है।",
+        "directionsToNext": "लकड़ी पुल पार करके लगभग 2.8 किमी दक्षिण में बाजीराव रोड और शुक्रवार पेठ की ओर बढ़ें। अगला स्थल राजा दिनकर केलकर संग्रहालय है।",
+        "narrationText": "पातालेश्वर गुफा मंदिर में आपका स्वागत है। एक ही बेसाल्ट चट्टान से तराशा गया यह परिसर अपनी प्राचीन शिल्पकला के लिए उल्लेखनीय है। अगला पड़ाव राजा दिनकर केलकर संग्रहालय है।"
+      },
+      "mr": {
+        "name": "पातालेश्वर लेणी मंदिर",
+        "shortDescription": "अंदाजे 8 व्या शतकातील राष्ट्रकूट काळात एकाच अखंड बेसाल्ट खडकात कोरलेले हे मंदिर खांबांचा मंडप आणि शांत प्रांगणासाठी ओळखले जाते.",
+        "directionsToNext": "लकडी पूल ओलांडून सुमारे 2.8 किमी दक्षिणेकडे बाजीराव रोड आणि शुक्रवार पेठेच्या दिशेने जा. पुढील ठिकाण राजा दिनकर केळकर संग्रहालय आहे.",
+        "narrationText": "पातालेश्वर लेणी मंदिरात आपले स्वागत आहे. एकाच अखंड खडकात कोरलेली ही प्राचीन वास्तू आपली शिल्पकला दाखवते. पुढील ठिकाण राजा दिनकर केळकर संग्रहालय आहे."
+      }
+    }
+  },
+  {
+    "tagId": "VG-PN-005",
+    "order": 5,
+    "area": "Shukrawar Peth, Pune",
+    "image": "/src/assets/images/spot_kelkar_museum_1797930390719.jpg",
+    "imageAlt": "Carved teakwood balconies and traditional stone courtyard inside Raja Dinkar Kelkar Museum in Pune",
+    "nextSpotId": "VG-PN-001",
+    "sampleNotice": "Sample content — historical description to be verified.",
+    "locales": {
+      "en": {
+        "name": "Raja Dinkar Kelkar Museum",
+        "shortDescription": "Heritage museum housed in a traditional wooden Wada setting, displaying everyday Indian craftwork, carved doors, brass lamps, musical instruments, and textile pieces collected over decades.",
+        "directionsToNext": "Walk or drive north along Bajirao Road for about 1.4 km to loop back to Shaniwar Wada, completing the sample Pune heritage circuit.",
+        "narrationText": "Welcome to Raja Dinkar Kelkar Museum. This sample description notes its carved Wada courtyard and regional craft collection. To loop back to the start of this sample route, continue north along Bajirao Road to Shaniwar Wada."
+      },
+      "hi": {
+        "name": "राजा दिनकर केलकर संग्रहालय",
+        "shortDescription": "पारंपरिक लकड़ी के वाड़ा शैली के परिसर में स्थित यह संग्रहालय भारतीय हस्तशिल्प, नक्काशीदार दरवाजों, पीतल के दीपकों और वाद्ययंत्रों के विविध संग्रह को प्रदर्शित करता है।",
+        "directionsToNext": "बाजीराव रोड से लगभग 1.4 किमी उत्तर की ओर जाकर शनिवार वाड़ा पर वापस लौटें और इस नमूना यात्रा मार्ग को पूरा करें।",
+        "narrationText": "राजा दिनकर केलकर संग्रहालय में आपका स्वागत है। यह नमूना जानकारी इसके पारंपरिक वाड़ा प्रांगण और हस्तशिल्प संग्रह का उल्लेख करती है। यात्रा मार्ग के पहले स्थल शनिवार वाड़ा तक बाजीराव रोड से वापस लौटें।"
+      },
+      "mr": {
+        "name": "राजा दिनकर केळकर संग्रहालय",
+        "shortDescription": "पारंपरिक लाकडी वाड्याच्या रचनेत वसलेले हे संग्रहालय भारतीय हस्तकला, कोरीव दरवाजे, पितळेचे दिवे आणि वाद्यसंपदा यांचे जतन व प्रदर्शन करते.",
+        "directionsToNext": "बाजीराव रोडने सुमारे 1.4 किमी उत्तरेकडे जाऊन पुन्हा शनिवार वाड्यावर या आणि हा नमुना पुणे हेरिटेज मार्ग पूर्ण करा.",
+        "narrationText": "राजा दिनकर केळकर संग्रहालयात आपले स्वागत आहे. ही नमुना माहिती यातील कोरीव वाडा आणि पारंपरिक कलासंपदेची ओळख देते. या नमुना मार्गाच्या सुरुवातीस शनिवार वाड्यावर परत जाण्यासाठी उत्तरेकडे जा."
+      }
+    }
+  }
+]

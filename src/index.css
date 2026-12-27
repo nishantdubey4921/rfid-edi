@@ -1,0 +1,118 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Tiro Devanagari Hindi", Georgia, serif;
+  --font-sans: "Mukta", system-ui, sans-serif;
+
+  --color-stone-paper: #e9e9e4;
+  --color-basalt: #2b2f33;
+  --color-deep-teal: #0f5c5a;
+  --color-marigold: #e8a317;
+}
+
+:root {
+  --bg: #e9e9e4;
+  --fg: #2b2f33;
+  --fg-muted: #4b5258;
+  --rule: rgba(43, 47, 51, 0.22);
+  --rule-soft: rgba(43, 47, 51, 0.12);
+  --teal: #0f5c5a;
+  --teal-ink: #e9e9e4;
+  --marigold: #e8a317;
+  --marigold-ink: #2b2f33;
+  --error: #9e2a2b;
+}
+
+.dark {
+  --bg: #2b2f33;
+  --fg: #e9e9e4;
+  --fg-muted: #c2c5bf;
+  --rule: rgba(233, 233, 228, 0.24);
+  --rule-soft: rgba(233, 233, 228, 0.13);
+  --teal: #0f5c5a;
+  --teal-ink: #e9e9e4;
+  --marigold: #e8a317;
+  --marigold-ink: #2b2f33;
+  --error: #f28482;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--bg);
+    color: var(--fg);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    text-wrap: balance;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--fg);
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0f5c5a;
+    outline-offset: 2px;
+  }
+
+  .dark :focus-visible {
+    outline-color: #e9e9e4;
+  }
+}
+
+@layer components {
+  .rule-top {
+    border-top: 1px solid var(--rule);
+  }
+
+  .rule-bottom {
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .rule-all {
+    border: 1px solid var(--rule);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Only permitted animation: the RFID scan ripple */
+@keyframes scan-ripple {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.72;
+  }
+  100% {
+    transform: scale(1.48);
+    opacity: 0;
+  }
+}
+
+.animate-scan-ripple {
+  animation: scan-ripple 0.95s ease-out forwards;
+}
+
+.animate-scan-ripple-delayed {
+  animation: scan-ripple 0.95s ease-out 0.2s forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-scan-ripple,
+  .animate-scan-ripple-delayed {
+    animation: none !important;
+  }
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
